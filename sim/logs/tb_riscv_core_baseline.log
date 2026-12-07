@@ -1,0 +1,20 @@
+VCD info: dumpfile sim/tb_riscv_core.vcd opened for output.
+PERF reference program: instructions=9 cycles=16 cpi_x1000=1777 load_use_stalls=1 redirects=1
+PERF single instruction: instructions=1 cycles=5 cpi_x1000=5000 load_use_stalls=0 redirects=0
+PERF alu ops: instructions=26 cycles=30 cpi_x1000=1153 load_use_stalls=0 redirects=0
+PERF forward ex/mem: instructions=5 cycles=9 cpi_x1000=1800 load_use_stalls=0 redirects=0
+PERF forward mem/wb: instructions=6 cycles=10 cpi_x1000=1666 load_use_stalls=0 redirects=0
+PERF load use variants: instructions=11 cycles=18 cpi_x1000=1636 load_use_stalls=3 redirects=0
+PERF load use branch: instructions=6 cycles=13 cpi_x1000=2166 load_use_stalls=1 redirects=1
+PERF branch types: instructions=20 cycles=36 cpi_x1000=1800 load_use_stalls=0 redirects=6
+PERF jumps: instructions=8 cycles=20 cpi_x1000=2500 load_use_stalls=0 redirects=4
+PERF back to back redirects: instructions=5 cycles=15 cpi_x1000=3000 load_use_stalls=0 redirects=3
+PERF x0 handling: instructions=6 cycles=10 cpi_x1000=1666 load_use_stalls=0 redirects=0
+PERF custom ops: instructions=13 cycles=18 cpi_x1000=1384 load_use_stalls=1 redirects=0
+PERF illegal instructions: instructions=7 cycles=11 cpi_x1000=1571 load_use_stalls=0 redirects=0
+PERF loads and stores: instructions=13 cycles=19 cpi_x1000=1461 load_use_stalls=2 redirects=0
+PERF two nops: instructions=2 cycles=6 cpi_x1000=3000 load_use_stalls=0 redirects=0
+PERF random programs: instructions=5276 cycles=6802 cpi_x1000=1289 load_use_stalls=70 redirects=505
+[tb_riscv_core] programs=135 instructions=5414 reference_cycles=7038 checks=416777 failures=0
+RESULT: PASS
+tb/unit/tb_riscv_core.v:726: $finish called at 96030000 (1ps)

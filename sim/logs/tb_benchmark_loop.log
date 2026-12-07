@@ -1,0 +1,12 @@
+WARNING: tb/performance/tb_benchmark.v:59: $readmemh(programs/benchmarks/expected.hex): Not enough words in the file for the requested range [0:15].
+WARNING: tb/performance/tb_benchmark.v:31: $readmemh(programs/benchmarks/loop.hex): Not enough words in the file for the requested range [0:1023].
+WARNING: tb/performance/tb_benchmark.v:31: $readmemh(programs/benchmarks/loop.hex): Not enough words in the file for the requested range [0:1023].
+WARNING: tb/performance/tb_benchmark.v:31: $readmemh(programs/benchmarks/loop.hex): Not enough words in the file for the requested range [0:1023].
+WARNING: tb/performance/tb_benchmark.v:31: $readmemh(programs/benchmarks/loop.hex): Not enough words in the file for the requested range [0:1023].
+BENCH loop baseline cycles=2005 instr=1204 cpi_x1000=1665 stalls=0 flushes=399 branches=400 mispredicts=399 data_hazards=402 result=80200
+BENCH loop static cycles=2005 instr=1204 cpi_x1000=1665 stalls=0 flushes=399 branches=400 mispredicts=399 data_hazards=402 result=80200
+BENCH loop bimodal cycles=1211 instr=1204 cpi_x1000=1005 stalls=0 flushes=2 branches=400 mispredicts=2 data_hazards=800 result=80200
+BENCH loop gshare cycles=1219 instr=1204 cpi_x1000=1012 stalls=0 flushes=6 branches=400 mispredicts=6 data_hazards=796 result=80200
+[tb_benchmark loop] checks=16 failures=0
+RESULT: PASS
+tb/performance/tb_benchmark.v:98: $finish called at 20210000 (1ps)

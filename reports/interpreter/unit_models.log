@@ -1,0 +1,7 @@
+test_perf(32,)           checks=3036 failures=0
+test_perf(8,)            checks=3030 failures=0
+test_clock_gate()        checks=8000 failures=0
+test_pipeline_registers() checks=24004 failures=0
+test_reset_sync()        checks=3 failures=0
+[unit models via interpreter] checks=38073 failures=0
+RESULT: PASS

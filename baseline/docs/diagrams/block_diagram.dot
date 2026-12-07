@@ -1,0 +1,41 @@
+digraph block {
+    rankdir=LR;
+    newrank=true;
+    graph [fontname="Helvetica", fontsize=13, nodesep=0.3, ranksep=0.55, labelloc=t, label="Low-Power 5-Stage RISC-V Core: block diagram"];
+    node [shape=box, style="rounded,filled", fillcolor="#eef3fb", fontname="Helvetica", fontsize=11, color="#35507a"];
+    edge [fontname="Helvetica", fontsize=9, color="#555555"];
+
+    subgraph cluster_if { label="IF"; style=rounded; color="#35507a"; pc [label="program_counter"]; imem [label="Instruction\nmemory", fillcolor="#f4f4f4"]; }
+    ifid [label="IF/ID", fillcolor="#fff3d6"];
+    subgraph cluster_id { label="ID"; style=rounded; color="#35507a"; dec [label="decoder"]; imm [label="immediate\ngenerator"]; rf [label="register_file"]; }
+    idex [label="ID/EX", fillcolor="#fff3d6"];
+    subgraph cluster_ex { label="EX"; style=rounded; color="#35507a"; alu [label="alu"]; cust [label="custom_alu\nextension"]; br [label="branch_unit"]; }
+    exmem [label="EX/MEM", fillcolor="#fff3d6"];
+    subgraph cluster_mem { label="MEM"; style=rounded; color="#35507a"; dmem [label="Data\nmemory", fillcolor="#f4f4f4"]; }
+    memwb [label="MEM/WB", fillcolor="#fff3d6"];
+    subgraph cluster_wb { label="WB"; style=rounded; color="#35507a"; wb [label="write-back\nmux"]; }
+
+    pc -> imem [label="addr"]; imem -> ifid [label="instr"]; pc -> ifid [label="pc"];
+    ifid -> dec; ifid -> imm; ifid -> rf [label="rs1, rs2"];
+    dec -> idex; imm -> idex; rf -> idex;
+    idex -> alu; idex -> cust; idex -> br;
+    alu -> exmem; cust -> exmem;
+    exmem -> dmem [label="addr, wdata"]; dmem -> memwb [label="rdata"]; exmem -> memwb;
+    memwb -> wb; 
+
+    subgraph cluster_ctl { label="Control and support"; style="rounded,dashed"; color="#888888";
+        haz [label="hazard_detection_unit\nload-use stall, flush", fillcolor="#fde2e2"];
+        fwd [label="forwarding_unit\nEX/MEM and MEM/WB bypass", fillcolor="#fde2e2"];
+        perf [label="perf_counters", fillcolor="#e3f4e3"];
+        cg [label="clock_gate x2\nreset_sync", fillcolor="#e3f4e3"];
+    }
+
+    wb -> rf [label="rd_data", constraint=false, color="#2a7a2a"];
+    br -> pc [label="redirect_pc", constraint=false, color="#b03030"];
+    haz -> pc [label="stall", style=dashed, constraint=false, color="#b03030"];
+    idex -> haz [style=dashed, constraint=false];
+    fwd -> alu [label="operand select", style=dashed, color="#2a7a2a"];
+    exmem -> fwd [style=dashed, constraint=false, color="#2a7a2a"];
+    memwb -> perf [label="retire", style=dashed];
+    cg -> rf [label="gated clock", style=dotted];
+}

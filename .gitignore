@@ -1,0 +1,5 @@
+sim/*.vvp
+sim/*.vcd
+sim/*.tcl
+__pycache__/
+*.pyc

@@ -1,0 +1,3 @@
+[tb_branch_predictor] checks=831 failures=0
+RESULT: PASS
+tb/unit/tb_branch_predictor.v:179: $finish called at 20656000 (1ps)

@@ -1,0 +1,4 @@
+VCD info: dumpfile sim/tb_clock_gate.vcd opened for output.
+[tb_clock_gate] checks=7081 failures=0 gclk_edges=1268
+RESULT: PASS
+tb/unit/tb_clock_gate.v:164: $finish called at 20100000 (1ps)

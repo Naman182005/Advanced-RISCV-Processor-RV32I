@@ -1,0 +1,4 @@
+VCD info: dumpfile sim/tb_program_counter.vcd opened for output.
+[tb_program_counter] checks=1038 failures=0
+RESULT: PASS
+tb/unit/tb_program_counter.v:156: $finish called at 5176000 (1ps)

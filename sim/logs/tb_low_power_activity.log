@@ -1,0 +1,12 @@
+VCD info: dumpfile sim/tb_low_power_activity.vcd opened for output.
+ACTIVITY alu operand toggles baseline=34760 low_power=31204 reduction_permille=102
+ACTIVITY custom operand toggles baseline=27276 low_power=3500 reduction_permille=871
+ACTIVITY branch operand toggles baseline=27276 low_power=6386 reduction_permille=765
+ACTIVITY id_ex data toggles baseline=55739 low_power=51722 reduction_permille=72
+ACTIVITY ex_mem result toggles baseline=23286 low_power=21180 reduction_permille=90
+ACTIVITY regfile clock edges baseline=6912 low_power=1515 reduction_permille=780
+ACTIVITY id_ex data clock edges baseline=6912 low_power=6543 reduction_permille=53
+ACTIVITY reference clock edges=6912
+[tb_low_power_activity] programs=24 checks=81530 failures=0
+RESULT: PASS
+tb/unit/tb_low_power_activity.v:331: $finish called at 70320000 (1ps)

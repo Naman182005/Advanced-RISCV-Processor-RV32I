@@ -1,0 +1,3 @@
+[tb_hazard_monitor] checks=2001 failures=0
+RESULT: PASS
+tb/unit/tb_hazard_monitor.v:102: $finish called at 20021000 (1ps)

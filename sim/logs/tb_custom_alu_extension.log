@@ -1,0 +1,4 @@
+VCD info: dumpfile sim/tb_custom_alu_extension.vcd opened for output.
+[tb_custom_alu_extension] checks=40124 failures=0
+RESULT: PASS
+tb/unit/tb_custom_alu_extension.v:151: $finish called at 40124000 (1ps)

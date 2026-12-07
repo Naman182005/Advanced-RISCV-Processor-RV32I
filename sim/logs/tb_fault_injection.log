@@ -1,0 +1,3 @@
+[tb_fault_injection] checks=93 failures=0
+RESULT: PASS
+tb/fault_injection/tb_fault_injection.v:200: $finish called at 10910000 (1ps)

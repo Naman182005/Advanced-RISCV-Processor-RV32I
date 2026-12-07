@@ -1,0 +1,5 @@
+VCD info: dumpfile sim/tb_decoder.vcd opened for output.
+[tb_decoder] directed_checks=2499 sweep_checks=393216 random_checks=20000
+[tb_decoder] checks=415715 failures=0
+RESULT: PASS
+tb/unit/tb_decoder.v:577: $finish called at 413368000 (1ps)

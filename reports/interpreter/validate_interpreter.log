@@ -1,0 +1,10 @@
+test_alu           checks=34100 failures=0
+test_immgen        checks=20000 failures=0
+test_pc            checks=3071 failures=0
+test_regfile       checks=6000 failures=0
+test_forwarding    checks=120000 failures=0
+test_hazard        checks=120000 failures=0
+test_decoder       checks=27320 failures=0
+test_custom        checks=40006 failures=0
+[interpreter validation] checks=370497 failures=0
+RESULT: PASS

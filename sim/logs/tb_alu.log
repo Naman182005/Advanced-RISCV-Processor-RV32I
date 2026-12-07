@@ -1,0 +1,4 @@
+VCD info: dumpfile sim/tb_alu.vcd opened for output.
+[tb_alu] checks=16053 failures=0
+RESULT: PASS
+tb/unit/tb_alu.v:152: $finish called at 16058000 (1ps)

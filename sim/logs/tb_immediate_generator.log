@@ -1,0 +1,4 @@
+VCD info: dumpfile sim/tb_immediate_generator.vcd opened for output.
+[tb_immediate_generator] checks=12569 failures=0
+RESULT: PASS
+tb/unit/tb_immediate_generator.v:173: $finish called at 12574000 (1ps)

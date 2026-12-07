@@ -1,0 +1,9 @@
+tool: project interpreter (tools/rtl_interp/tbsim.py, not Icarus)
+tb_benchmark_arith           PASS           16.4s  [tb_benchmark arith] checks=16 failures=0
+tb_benchmark_custom          PASS           10.7s  [tb_benchmark custom] checks=16 failures=0
+tb_benchmark_branch          PASS           33.9s  [tb_benchmark branch] checks=16 failures=0
+tb_benchmark_loop            PASS           16.9s  [tb_benchmark loop] checks=16 failures=0
+tb_benchmark_loadstore       PASS            4.6s  [tb_benchmark loadstore] checks=112 failures=0
+tb_benchmark_hazard          PASS            7.8s  [tb_benchmark hazard] checks=25 failures=0
+tb_benchmark_mixed           PASS            7.6s  [tb_benchmark mixed] checks=238 failures=0
+7 of 7 passed

@@ -1,0 +1,19 @@
+mutation  0: rtl/alu.v                    `ALU_SRA:  result = a_signed >>> shamt;          -> DETECTED
+mutation  1: rtl/hazard_detection_unit.v  assign load_use_stall = load_use_hazard & ~redir -> DETECTED
+mutation  2: rtl/program_counter.v        pc <= RESET_VECTOR                               -> DETECTED
+mutation  3: rtl/custom_alu_extension.v   (a[31] == b[31])                                 -> DETECTED
+mutation  4: rtl/forwarding_unit.v        FWD_MEMWB                                        -> DETECTED
+mutation  5: rtl/branch_unit.v            {jalr_sum[31:1], 1'b0}                           -> DETECTED
+mutation  6: rtl/riscv_core.v             .enable(id_ex_data_enable),                      -> DETECTED
+mutation  7: rtl/riscv_core.v             .enable(regfile_write_enable),                   -> DETECTED
+mutation  8: rtl/riscv_core.v             wire branch_active = id_ex_valid & (id_ex_branch -> DETECTED
+mutation  9: rtl/riscv_core.v             wire custom_active = id_ex_valid & (id_ex_res_se -> DETECTED
+mutation 10: rtl/riscv_core.v             .data_en((LOW_POWER != 0) ? ex_mem_valid : 1'b1) -> DETECTED
+mutation 11: rtl/riscv_core.v             .flush(flush_if_id | stop),                      -> DETECTED
+mutation 12: rtl/clock_gate.v             if (!clk)                                        -> DETECTED
+mutation 13: rtl/mem_wb_reg.v             if (data_en) begin                               -> DETECTED
+mutation 14: rtl/id_ex_reg.v              end else if (clear) begin                        -> DETECTED
+mutation 15: rtl/if_id_reg.v              else if (flush)                                  -> DETECTED
+mutation 16: rtl/perf_counters.v          if (redirect_taken)                              -> DETECTED
+[mutation check] mutations=17 detected=17
+RESULT: PASS

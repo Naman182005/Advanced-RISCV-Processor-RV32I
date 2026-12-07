@@ -1,0 +1,4 @@
+VCD info: dumpfile sim/tb_register_file.vcd opened for output.
+[tb_register_file] checks=6164 failures=0
+RESULT: PASS
+tb/unit/tb_register_file.v:231: $finish called at 31395000 (1ps)

@@ -1,0 +1,10 @@
+ACTIVITY alu operand toggles baseline=31428 low_power=27156 reduction_permille=135
+ACTIVITY custom operand toggles baseline=20878 low_power=2754 reduction_permille=868
+ACTIVITY branch operand toggles baseline=20878 low_power=4746 reduction_permille=772
+ACTIVITY id_ex data toggles baseline=53780 low_power=47523 reduction_permille=116
+ACTIVITY ex_mem result toggles baseline=18790 low_power=16190 reduction_permille=138
+ACTIVITY regfile clock edges baseline=6888 low_power=1621 reduction_permille=764
+ACTIVITY id_ex data clock edges baseline=6888 low_power=6407 reduction_permille=69
+ACTIVITY reference clock edges=6864
+[activity comparison via interpreter] programs=24 lockstep_mismatches=0
+RESULT: PASS

@@ -1,0 +1,5 @@
+VCD info: dumpfile sim/tb_hazard_detection_unit.vcd opened for output.
+[tb_hazard_detection_unit] directed_checks=112 context_checks=78 exhaustive_checks=16384 random_checks=80000
+[tb_hazard_detection_unit] checks=96574 failures=0
+RESULT: PASS
+tb/unit/tb_hazard_detection_unit.v:380: $finish called at 24168000 (1ps)

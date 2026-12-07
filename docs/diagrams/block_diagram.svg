@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="1595pt" height="366pt"
+ viewBox="0.00 0.00 1595.00 366.19" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 362.19)">
+<title>block</title>
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-362.19 1591,-362.19 1591,4 -4,4"/>
+<text text-anchor="middle" x="793.5" y="-343.79" font-family="Helvetica,sans-Serif" font-size="13.00">Low&#45;Power 5&#45;Stage RISC&#45;V Core: block diagram</text>
+<g id="clust1" class="cluster">
+<title>cluster_if</title>
+<path fill="none" stroke="#35507a" d="M33.5,-235.19C33.5,-235.19 286,-235.19 286,-235.19 292,-235.19 298,-241.19 298,-247.19 298,-247.19 298,-297.19 298,-297.19 298,-303.19 292,-309.19 286,-309.19 286,-309.19 33.5,-309.19 33.5,-309.19 27.5,-309.19 21.5,-303.19 21.5,-297.19 21.5,-297.19 21.5,-247.19 21.5,-247.19 21.5,-241.19 27.5,-235.19 33.5,-235.19"/>
+<text text-anchor="middle" x="159.75" y="-294.79" font-family="Helvetica,sans-Serif" font-size="13.00">IF</text>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_id</title>
+<path fill="none" stroke="#35507a" d="M540,-138.19C540,-138.19 613,-138.19 613,-138.19 619,-138.19 625,-144.19 625,-150.19 625,-150.19 625,-316.19 625,-316.19 625,-322.19 619,-328.19 613,-328.19 613,-328.19 540,-328.19 540,-328.19 534,-328.19 528,-322.19 528,-316.19 528,-316.19 528,-150.19 528,-150.19 528,-144.19 534,-138.19 540,-138.19"/>
+<text text-anchor="middle" x="576.5" y="-313.79" font-family="Helvetica,sans-Serif" font-size="13.00">ID</text>
+</g>
+<g id="clust3" class="cluster">
+<title>cluster_ex</title>
+<path fill="none" stroke="#35507a" d="M949,-138.19C949,-138.19 1021,-138.19 1021,-138.19 1027,-138.19 1033,-144.19 1033,-150.19 1033,-150.19 1033,-316.19 1033,-316.19 1033,-322.19 1027,-328.19 1021,-328.19 1021,-328.19 949,-328.19 949,-328.19 943,-328.19 937,-322.19 937,-316.19 937,-316.19 937,-150.19 937,-150.19 937,-144.19 943,-138.19 949,-138.19"/>
+<text text-anchor="middle" x="985" y="-313.79" font-family="Helvetica,sans-Serif" font-size="13.00">EX</text>
+</g>
+<g id="clust4" class="cluster">
+<title>cluster_mem</title>
+<path fill="none" stroke="#35507a" d="M1226,-187.19C1226,-187.19 1280,-187.19 1280,-187.19 1286,-187.19 1292,-193.19 1292,-199.19 1292,-199.19 1292,-249.19 1292,-249.19 1292,-255.19 1286,-261.19 1280,-261.19 1280,-261.19 1226,-261.19 1226,-261.19 1220,-261.19 1214,-255.19 1214,-249.19 1214,-249.19 1214,-199.19 1214,-199.19 1214,-193.19 1220,-187.19 1226,-187.19"/>
+<text text-anchor="middle" x="1253" y="-246.79" font-family="Helvetica,sans-Serif" font-size="13.00">MEM</text>
+</g>
+<g id="clust5" class="cluster">
+<title>cluster_wb</title>
+<path fill="none" stroke="#35507a" d="M1492,-152.19C1492,-152.19 1558,-152.19 1558,-152.19 1564,-152.19 1570,-158.19 1570,-164.19 1570,-164.19 1570,-214.19 1570,-214.19 1570,-220.19 1564,-226.19 1558,-226.19 1558,-226.19 1492,-226.19 1492,-226.19 1486,-226.19 1480,-220.19 1480,-214.19 1480,-214.19 1480,-164.19 1480,-164.19 1480,-158.19 1486,-152.19 1492,-152.19"/>
+<text text-anchor="middle" x="1525" y="-211.79" font-family="Helvetica,sans-Serif" font-size="13.00">WB</text>
+</g>
+<g id="clust6" class="cluster">
+<title>cluster_ctl</title>
+<path fill="none" stroke="#888888" stroke-dasharray="5,2" d="M20,-18.19C20,-18.19 1567,-18.19 1567,-18.19 1573,-18.19 1579,-24.19 1579,-30.19 1579,-30.19 1579,-80.19 1579,-80.19 1579,-86.19 1573,-92.19 1567,-92.19 1567,-92.19 20,-92.19 20,-92.19 14,-92.19 8,-86.19 8,-80.19 8,-80.19 8,-30.19 8,-30.19 8,-24.19 14,-18.19 20,-18.19"/>
+<text text-anchor="middle" x="793.5" y="-77.79" font-family="Helvetica,sans-Serif" font-size="13.00">Control and support</text>
+</g>
+<g id="node1" class="node">
+<title>pc</title>
+<path fill="#eef3fb" stroke="#35507a" d="M127.5,-279.19C127.5,-279.19 41.5,-279.19 41.5,-279.19 35.5,-279.19 29.5,-273.19 29.5,-267.19 29.5,-267.19 29.5,-255.19 29.5,-255.19 29.5,-249.19 35.5,-243.19 41.5,-243.19 41.5,-243.19 127.5,-243.19 127.5,-243.19 133.5,-243.19 139.5,-249.19 139.5,-255.19 139.5,-255.19 139.5,-267.19 139.5,-267.19 139.5,-273.19 133.5,-279.19 127.5,-279.19"/>
+<text text-anchor="middle" x="84.5" y="-258.39" font-family="Helvetica,sans-Serif" font-size="11.00">program_counter</text>
+</g>
+<g id="node2" class="node">
+<title>imem</title>
+<path fill="#f4f4f4" stroke="#35507a" d="M278,-279.19C278,-279.19 227,-279.19 227,-279.19 221,-279.19 215,-273.19 215,-267.19 215,-267.19 215,-255.19 215,-255.19 215,-249.19 221,-243.19 227,-243.19 227,-243.19 278,-243.19 278,-243.19 284,-243.19 290,-249.19 290,-255.19 290,-255.19 290,-267.19 290,-267.19 290,-273.19 284,-279.19 278,-279.19"/>
+<text text-anchor="middle" x="252.5" y="-264.39" font-family="Helvetica,sans-Serif" font-size="11.00">Instruction</text>
+<text text-anchor="middle" x="252.5" y="-252.39" font-family="Helvetica,sans-Serif" font-size="11.00">memory</text>
+</g>
+<g id="edge1" class="edge">
+<title>pc&#45;&gt;imem</title>
+<path fill="none" stroke="#555555" d="M139.85,-261.19C160.79,-261.19 184.5,-261.19 204.66,-261.19"/>
+<polygon fill="#555555" stroke="#555555" points="204.85,-264.69 214.85,-261.19 204.85,-257.69 204.85,-264.69"/>
+<text text-anchor="middle" x="184" y="-263.99" font-family="Helvetica,sans-Serif" font-size="9.00">addr</text>
+</g>
+<g id="node3" class="node">
+<title>ifid</title>
+<path fill="#fff3d6" stroke="#35507a" d="M412,-240.19C412,-240.19 382,-240.19 382,-240.19 376,-240.19 370,-234.19 370,-228.19 370,-228.19 370,-216.19 370,-216.19 370,-210.19 376,-204.19 382,-204.19 382,-204.19 412,-204.19 412,-204.19 418,-204.19 424,-210.19 424,-216.19 424,-216.19 424,-228.19 424,-228.19 424,-234.19 418,-240.19 412,-240.19"/>
+<text text-anchor="middle" x="397" y="-219.39" font-family="Helvetica,sans-Serif" font-size="11.00">IF/ID</text>
+</g>
+<g id="edge3" class="edge">
+<title>pc&#45;&gt;ifid</title>
+<path fill="none" stroke="#555555" d="M139.58,-254.4C202.62,-246.48 305.08,-233.61 359.43,-226.79"/>
+<polygon fill="#555555" stroke="#555555" points="360.15,-230.23 369.64,-225.51 359.28,-223.28 360.15,-230.23"/>
+<text text-anchor="middle" x="252.5" y="-246.99" font-family="Helvetica,sans-Serif" font-size="9.00">pc</text>
+</g>
+<g id="edge2" class="edge">
+<title>imem&#45;&gt;ifid</title>
+<path fill="none" stroke="#555555" d="M290.2,-251.15C311.7,-245.27 338.73,-237.87 360.1,-232.02"/>
+<polygon fill="#555555" stroke="#555555" points="361.05,-235.39 369.77,-229.37 359.2,-228.64 361.05,-235.39"/>
+<text text-anchor="middle" x="320.5" y="-246.99" font-family="Helvetica,sans-Serif" font-size="9.00">instr</text>
+</g>
+<g id="node4" class="node">
+<title>dec</title>
+<path fill="#eef3fb" stroke="#35507a" d="M595,-298.19C595,-298.19 558,-298.19 558,-298.19 552,-298.19 546,-292.19 546,-286.19 546,-286.19 546,-274.19 546,-274.19 546,-268.19 552,-262.19 558,-262.19 558,-262.19 595,-262.19 595,-262.19 601,-262.19 607,-268.19 607,-274.19 607,-274.19 607,-286.19 607,-286.19 607,-292.19 601,-298.19 595,-298.19"/>
+<text text-anchor="middle" x="576.5" y="-277.39" font-family="Helvetica,sans-Serif" font-size="11.00">decoder</text>
+</g>
+<g id="edge4" class="edge">
+<title>ifid&#45;&gt;dec</title>
+<path fill="none" stroke="#555555" d="M424.28,-233.99C436,-239.02 450.06,-244.74 463,-249.19 486.82,-257.39 514.03,-264.93 535.73,-270.53"/>
+<polygon fill="#555555" stroke="#555555" points="535.03,-273.96 545.58,-273.03 536.75,-267.18 535.03,-273.96"/>
+</g>
+<g id="node5" class="node">
+<title>imm</title>
+<path fill="#eef3fb" stroke="#35507a" d="M602,-240.19C602,-240.19 551,-240.19 551,-240.19 545,-240.19 539,-234.19 539,-228.19 539,-228.19 539,-216.19 539,-216.19 539,-210.19 545,-204.19 551,-204.19 551,-204.19 602,-204.19 602,-204.19 608,-204.19 614,-210.19 614,-216.19 614,-216.19 614,-228.19 614,-228.19 614,-234.19 608,-240.19 602,-240.19"/>
+<text text-anchor="middle" x="576.5" y="-225.39" font-family="Helvetica,sans-Serif" font-size="11.00">immediate</text>
+<text text-anchor="middle" x="576.5" y="-213.39" font-family="Helvetica,sans-Serif" font-size="11.00">generator</text>
+</g>
+<g id="edge5" class="edge">
+<title>ifid&#45;&gt;imm</title>
+<path fill="none" stroke="#555555" d="M424.19,-222.19C451.63,-222.19 495.31,-222.19 528.7,-222.19"/>
+<polygon fill="#555555" stroke="#555555" points="528.7,-225.69 538.7,-222.19 528.7,-218.69 528.7,-225.69"/>
+</g>
+<g id="node6" class="node">
+<title>rf</title>
+<path fill="#eef3fb" stroke="#35507a" d="M605,-182.19C605,-182.19 548,-182.19 548,-182.19 542,-182.19 536,-176.19 536,-170.19 536,-170.19 536,-158.19 536,-158.19 536,-152.19 542,-146.19 548,-146.19 548,-146.19 605,-146.19 605,-146.19 611,-146.19 617,-152.19 617,-158.19 617,-158.19 617,-170.19 617,-170.19 617,-176.19 611,-182.19 605,-182.19"/>
+<text text-anchor="middle" x="576.5" y="-161.39" font-family="Helvetica,sans-Serif" font-size="11.00">register_file</text>
+</g>
+<g id="edge6" class="edge">
+<title>ifid&#45;&gt;rf</title>
+<path fill="none" stroke="#555555" d="M424.19,-213.64C450.85,-204.93 492.82,-191.21 525.8,-180.43"/>
+<polygon fill="#555555" stroke="#555555" points="527.31,-183.62 535.72,-177.19 525.13,-176.97 527.31,-183.62"/>
+<text text-anchor="middle" x="489.5" y="-201.99" font-family="Helvetica,sans-Serif" font-size="9.00">rs1, rs2</text>
+</g>
+<g id="node7" class="node">
+<title>idex</title>
+<path fill="#fff3d6" stroke="#35507a" d="M763,-240.19C763,-240.19 733,-240.19 733,-240.19 727,-240.19 721,-234.19 721,-228.19 721,-228.19 721,-216.19 721,-216.19 721,-210.19 727,-204.19 733,-204.19 733,-204.19 763,-204.19 763,-204.19 769,-204.19 775,-210.19 775,-216.19 775,-216.19 775,-228.19 775,-228.19 775,-234.19 769,-240.19 763,-240.19"/>
+<text text-anchor="middle" x="748" y="-219.39" font-family="Helvetica,sans-Serif" font-size="11.00">ID/EX</text>
+</g>
+<g id="edge7" class="edge">
+<title>dec&#45;&gt;idex</title>
+<path fill="none" stroke="#555555" d="M607.02,-270.09C636.04,-260.16 680.35,-245 711.32,-234.4"/>
+<polygon fill="#555555" stroke="#555555" points="712.54,-237.68 720.87,-231.14 710.28,-231.06 712.54,-237.68"/>
+</g>
+<g id="edge8" class="edge">
+<title>imm&#45;&gt;idex</title>
+<path fill="none" stroke="#555555" d="M614.28,-222.19C642.77,-222.19 682.05,-222.19 710.47,-222.19"/>
+<polygon fill="#555555" stroke="#555555" points="710.79,-225.69 720.79,-222.19 710.79,-218.69 710.79,-225.69"/>
+</g>
+<g id="edge9" class="edge">
+<title>rf&#45;&gt;idex</title>
+<path fill="none" stroke="#555555" d="M617.24,-177.79C645.74,-187.54 683.8,-200.57 711.32,-209.99"/>
+<polygon fill="#555555" stroke="#555555" points="710.36,-213.36 720.95,-213.28 712.62,-206.73 710.36,-213.36"/>
+</g>
+<g id="node8" class="node">
+<title>alu</title>
+<path fill="#eef3fb" stroke="#35507a" d="M1000,-182.19C1000,-182.19 970,-182.19 970,-182.19 964,-182.19 958,-176.19 958,-170.19 958,-170.19 958,-158.19 958,-158.19 958,-152.19 964,-146.19 970,-146.19 970,-146.19 1000,-146.19 1000,-146.19 1006,-146.19 1012,-152.19 1012,-158.19 1012,-158.19 1012,-170.19 1012,-170.19 1012,-176.19 1006,-182.19 1000,-182.19"/>
+<text text-anchor="middle" x="985" y="-161.39" font-family="Helvetica,sans-Serif" font-size="11.00">alu</text>
+</g>
+<g id="edge10" class="edge">
+<title>idex&#45;&gt;alu</title>
+<path fill="none" stroke="#555555" d="M775.05,-215.77C817.13,-205.38 900.18,-184.88 947.93,-173.1"/>
+<polygon fill="#555555" stroke="#555555" points="948.97,-176.45 957.84,-170.65 947.29,-169.65 948.97,-176.45"/>
+</g>
+<g id="node9" class="node">
+<title>cust</title>
+<path fill="#eef3fb" stroke="#35507a" d="M1012.5,-298.19C1012.5,-298.19 957.5,-298.19 957.5,-298.19 951.5,-298.19 945.5,-292.19 945.5,-286.19 945.5,-286.19 945.5,-274.19 945.5,-274.19 945.5,-268.19 951.5,-262.19 957.5,-262.19 957.5,-262.19 1012.5,-262.19 1012.5,-262.19 1018.5,-262.19 1024.5,-268.19 1024.5,-274.19 1024.5,-274.19 1024.5,-286.19 1024.5,-286.19 1024.5,-292.19 1018.5,-298.19 1012.5,-298.19"/>
+<text text-anchor="middle" x="985" y="-283.39" font-family="Helvetica,sans-Serif" font-size="11.00">custom_alu</text>
+<text text-anchor="middle" x="985" y="-271.39" font-family="Helvetica,sans-Serif" font-size="11.00">extension</text>
+</g>
+<g id="edge11" class="edge">
+<title>idex&#45;&gt;cust</title>
+<path fill="none" stroke="#555555" d="M775.43,-228.75C797.5,-234.23 829.8,-242.23 858,-249.19 883.64,-255.53 912.23,-262.56 935.68,-268.33"/>
+<polygon fill="#555555" stroke="#555555" points="934.85,-271.72 945.39,-270.71 936.52,-264.93 934.85,-271.72"/>
+</g>
+<g id="node10" class="node">
+<title>br</title>
+<path fill="#eef3fb" stroke="#35507a" d="M1013,-240.19C1013,-240.19 957,-240.19 957,-240.19 951,-240.19 945,-234.19 945,-228.19 945,-228.19 945,-216.19 945,-216.19 945,-210.19 951,-204.19 957,-204.19 957,-204.19 1013,-204.19 1013,-204.19 1019,-204.19 1025,-210.19 1025,-216.19 1025,-216.19 1025,-228.19 1025,-228.19 1025,-234.19 1019,-240.19 1013,-240.19"/>
+<text text-anchor="middle" x="985" y="-219.39" font-family="Helvetica,sans-Serif" font-size="11.00">branch_unit</text>
+</g>
+<g id="edge12" class="edge">
+<title>idex&#45;&gt;br</title>
+<path fill="none" stroke="#555555" d="M775.05,-222.19C813.54,-222.19 886.29,-222.19 934.97,-222.19"/>
+<polygon fill="#555555" stroke="#555555" points="934.97,-225.69 944.97,-222.19 934.97,-218.69 934.97,-225.69"/>
+</g>
+<g id="node15" class="node">
+<title>haz</title>
+<path fill="#fde2e2" stroke="#35507a" d="M141,-62.19C141,-62.19 28,-62.19 28,-62.19 22,-62.19 16,-56.19 16,-50.19 16,-50.19 16,-38.19 16,-38.19 16,-32.19 22,-26.19 28,-26.19 28,-26.19 141,-26.19 141,-26.19 147,-26.19 153,-32.19 153,-38.19 153,-38.19 153,-50.19 153,-50.19 153,-56.19 147,-62.19 141,-62.19"/>
+<text text-anchor="middle" x="84.5" y="-47.39" font-family="Helvetica,sans-Serif" font-size="11.00">hazard_detection_unit</text>
+<text text-anchor="middle" x="84.5" y="-35.39" font-family="Helvetica,sans-Serif" font-size="11.00">load&#45;use stall, flush</text>
+</g>
+<g id="edge22" class="edge">
+<title>idex&#45;&gt;haz</title>
+<path fill="none" stroke="#555555" stroke-dasharray="5,2" d="M729.29,-203.98C685.62,-160.58 567.29,-51.96 443,-15.19 346.48,13.36 229.31,-5.71 156.06,-23.64"/>
+<polygon fill="#555555" stroke="#555555" points="154.87,-20.33 146.02,-26.16 156.57,-27.12 154.87,-20.33"/>
+</g>
+<g id="node11" class="node">
+<title>exmem</title>
+<path fill="#fff3d6" stroke="#35507a" d="M1115,-213.19C1115,-213.19 1078,-213.19 1078,-213.19 1072,-213.19 1066,-207.19 1066,-201.19 1066,-201.19 1066,-189.19 1066,-189.19 1066,-183.19 1072,-177.19 1078,-177.19 1078,-177.19 1115,-177.19 1115,-177.19 1121,-177.19 1127,-183.19 1127,-189.19 1127,-189.19 1127,-201.19 1127,-201.19 1127,-207.19 1121,-213.19 1115,-213.19"/>
+<text text-anchor="middle" x="1096.5" y="-192.39" font-family="Helvetica,sans-Serif" font-size="11.00">EX/MEM</text>
+</g>
+<g id="edge13" class="edge">
+<title>alu&#45;&gt;exmem</title>
+<path fill="none" stroke="#555555" d="M1012.23,-171.62C1025.29,-175.32 1041.35,-179.86 1055.87,-183.97"/>
+<polygon fill="#555555" stroke="#555555" points="1055.04,-187.38 1065.62,-186.73 1056.95,-180.64 1055.04,-187.38"/>
+</g>
+<g id="edge14" class="edge">
+<title>cust&#45;&gt;exmem</title>
+<path fill="none" stroke="#555555" d="M1024.6,-263.52C1027.51,-261.84 1030.35,-260.06 1033,-258.19 1047.98,-247.64 1062.54,-233.3 1073.82,-220.96"/>
+<polygon fill="#555555" stroke="#555555" points="1076.7,-222.99 1080.74,-213.2 1071.47,-218.33 1076.7,-222.99"/>
+</g>
+<g id="edge20" class="edge">
+<title>br&#45;&gt;pc</title>
+<path fill="none" stroke="#b03030" d="M944.75,-209.12C879.35,-188.09 743.56,-147.67 625,-133.19 439.04,-110.49 224.03,-196.28 131.61,-238.73"/>
+<polygon fill="#b03030" stroke="#b03030" points="129.86,-235.68 122.26,-243.06 132.81,-242.03 129.86,-235.68"/>
+<text text-anchor="middle" x="489.5" y="-138.99" font-family="Helvetica,sans-Serif" font-size="9.00">redirect_pc</text>
+</g>
+<g id="node12" class="node">
+<title>dmem</title>
+<path fill="#f4f4f4" stroke="#35507a" d="M1272,-231.19C1272,-231.19 1234,-231.19 1234,-231.19 1228,-231.19 1222,-225.19 1222,-219.19 1222,-219.19 1222,-207.19 1222,-207.19 1222,-201.19 1228,-195.19 1234,-195.19 1234,-195.19 1272,-195.19 1272,-195.19 1278,-195.19 1284,-201.19 1284,-207.19 1284,-207.19 1284,-219.19 1284,-219.19 1284,-225.19 1278,-231.19 1272,-231.19"/>
+<text text-anchor="middle" x="1253" y="-216.39" font-family="Helvetica,sans-Serif" font-size="11.00">Data</text>
+<text text-anchor="middle" x="1253" y="-204.39" font-family="Helvetica,sans-Serif" font-size="11.00">memory</text>
+</g>
+<g id="edge15" class="edge">
+<title>exmem&#45;&gt;dmem</title>
+<path fill="none" stroke="#555555" d="M1127.29,-198.67C1151.29,-201.46 1185.26,-205.42 1211.69,-208.5"/>
+<polygon fill="#555555" stroke="#555555" points="1211.44,-211.99 1221.78,-209.67 1212.25,-205.04 1211.44,-211.99"/>
+<text text-anchor="middle" x="1174.5" y="-208.99" font-family="Helvetica,sans-Serif" font-size="9.00">addr, wdata</text>
+</g>
+<g id="node13" class="node">
+<title>memwb</title>
+<path fill="#fff3d6" stroke="#35507a" d="M1402,-189.19C1402,-189.19 1361,-189.19 1361,-189.19 1355,-189.19 1349,-183.19 1349,-177.19 1349,-177.19 1349,-165.19 1349,-165.19 1349,-159.19 1355,-153.19 1361,-153.19 1361,-153.19 1402,-153.19 1402,-153.19 1408,-153.19 1414,-159.19 1414,-165.19 1414,-165.19 1414,-177.19 1414,-177.19 1414,-183.19 1408,-189.19 1402,-189.19"/>
+<text text-anchor="middle" x="1381.5" y="-168.39" font-family="Helvetica,sans-Serif" font-size="11.00">MEM/WB</text>
+</g>
+<g id="edge17" class="edge">
+<title>exmem&#45;&gt;memwb</title>
+<path fill="none" stroke="#555555" d="M1127.25,-192.67C1177.88,-188.38 1280.93,-179.64 1338.75,-174.74"/>
+<polygon fill="#555555" stroke="#555555" points="1339.33,-178.2 1349,-173.87 1338.74,-171.22 1339.33,-178.2"/>
+</g>
+<g id="node16" class="node">
+<title>fwd</title>
+<path fill="#fde2e2" stroke="#35507a" d="M826,-62.19C826,-62.19 670,-62.19 670,-62.19 664,-62.19 658,-56.19 658,-50.19 658,-50.19 658,-38.19 658,-38.19 658,-32.19 664,-26.19 670,-26.19 670,-26.19 826,-26.19 826,-26.19 832,-26.19 838,-32.19 838,-38.19 838,-38.19 838,-50.19 838,-50.19 838,-56.19 832,-62.19 826,-62.19"/>
+<text text-anchor="middle" x="748" y="-47.39" font-family="Helvetica,sans-Serif" font-size="11.00">forwarding_unit</text>
+<text text-anchor="middle" x="748" y="-35.39" font-family="Helvetica,sans-Serif" font-size="11.00">EX/MEM and MEM/WB bypass</text>
+</g>
+<g id="edge24" class="edge">
+<title>exmem&#45;&gt;fwd</title>
+<path fill="none" stroke="#2a7a2a" stroke-dasharray="5,2" d="M1070.37,-177.12C1068.86,-175.83 1067.39,-174.52 1066,-173.19 1049.31,-157.3 1052.12,-146.06 1033,-133.19 977.58,-95.9 905.72,-73.58 848.14,-60.62"/>
+<polygon fill="#2a7a2a" stroke="#2a7a2a" points="848.82,-57.18 838.3,-58.46 847.32,-64.02 848.82,-57.18"/>
+</g>
+<g id="edge16" class="edge">
+<title>dmem&#45;&gt;memwb</title>
+<path fill="none" stroke="#555555" d="M1284.3,-203.13C1300.7,-197.69 1321.21,-190.88 1339.07,-184.95"/>
+<polygon fill="#555555" stroke="#555555" points="1340.29,-188.23 1348.68,-181.76 1338.09,-181.59 1340.29,-188.23"/>
+<text text-anchor="middle" x="1316.5" y="-197.99" font-family="Helvetica,sans-Serif" font-size="9.00">rdata</text>
+</g>
+<g id="node14" class="node">
+<title>wb</title>
+<path fill="#eef3fb" stroke="#35507a" d="M1550,-196.19C1550,-196.19 1500,-196.19 1500,-196.19 1494,-196.19 1488,-190.19 1488,-184.19 1488,-184.19 1488,-172.19 1488,-172.19 1488,-166.19 1494,-160.19 1500,-160.19 1500,-160.19 1550,-160.19 1550,-160.19 1556,-160.19 1562,-166.19 1562,-172.19 1562,-172.19 1562,-184.19 1562,-184.19 1562,-190.19 1556,-196.19 1550,-196.19"/>
+<text text-anchor="middle" x="1525" y="-181.39" font-family="Helvetica,sans-Serif" font-size="11.00">write&#45;back</text>
+<text text-anchor="middle" x="1525" y="-169.39" font-family="Helvetica,sans-Serif" font-size="11.00">mux</text>
+</g>
+<g id="edge18" class="edge">
+<title>memwb&#45;&gt;wb</title>
+<path fill="none" stroke="#555555" d="M1414.26,-172.77C1432.94,-173.69 1456.89,-174.87 1477.65,-175.9"/>
+<polygon fill="#555555" stroke="#555555" points="1477.7,-179.41 1487.86,-176.41 1478.05,-172.42 1477.7,-179.41"/>
+</g>
+<g id="node17" class="node">
+<title>perf</title>
+<path fill="#e3f4e3" stroke="#35507a" d="M1559,-62.19C1559,-62.19 1491,-62.19 1491,-62.19 1485,-62.19 1479,-56.19 1479,-50.19 1479,-50.19 1479,-38.19 1479,-38.19 1479,-32.19 1485,-26.19 1491,-26.19 1491,-26.19 1559,-26.19 1559,-26.19 1565,-26.19 1571,-32.19 1571,-38.19 1571,-38.19 1571,-50.19 1571,-50.19 1571,-56.19 1565,-62.19 1559,-62.19"/>
+<text text-anchor="middle" x="1525" y="-41.39" font-family="Helvetica,sans-Serif" font-size="11.00">perf_counters</text>
+</g>
+<g id="edge25" class="edge">
+<title>memwb&#45;&gt;perf</title>
+<path fill="none" stroke="#555555" stroke-dasharray="5,2" d="M1414.34,-155.37C1428.78,-147.39 1445.58,-136.92 1459,-125.19 1477.27,-109.24 1494.29,-87.68 1506.33,-70.81"/>
+<polygon fill="#555555" stroke="#555555" points="1509.29,-72.68 1512.15,-62.48 1503.55,-68.67 1509.29,-72.68"/>
+<text text-anchor="middle" x="1446.5" y="-144.99" font-family="Helvetica,sans-Serif" font-size="9.00">retire</text>
+</g>
+<g id="edge19" class="edge">
+<title>wb&#45;&gt;rf</title>
+<path fill="none" stroke="#2a7a2a" d="M1487.96,-172.19C1478.55,-170.74 1468.41,-169.3 1459,-168.19 1270.33,-145.96 1222.81,-140.98 1033,-133.19 990.37,-131.45 977.48,-119.7 937,-133.19 930.68,-135.3 931.25,-139.89 925,-142.19 824.39,-179.3 696.35,-175.55 627.21,-169.74"/>
+<polygon fill="#2a7a2a" stroke="#2a7a2a" points="627.31,-166.24 617.04,-168.84 626.69,-173.21 627.31,-166.24"/>
+<text text-anchor="middle" x="1096.5" y="-139.99" font-family="Helvetica,sans-Serif" font-size="9.00">rd_data</text>
+</g>
+<g id="edge21" class="edge">
+<title>haz&#45;&gt;pc</title>
+<path fill="none" stroke="#b03030" stroke-dasharray="5,2" d="M84.5,-62.32C84.5,-100.14 84.5,-187.67 84.5,-232.94"/>
+<polygon fill="#b03030" stroke="#b03030" points="81,-232.97 84.5,-242.97 88,-232.97 81,-232.97"/>
+<text text-anchor="middle" x="76.5" y="-150.49" font-family="Helvetica,sans-Serif" font-size="9.00">stall</text>
+</g>
+<g id="edge23" class="edge">
+<title>fwd&#45;&gt;alu</title>
+<path fill="none" stroke="#2a7a2a" stroke-dasharray="5,2" d="M782.74,-62.34C820.2,-82.35 882.56,-115.28 937,-142.19 940.62,-143.99 944.42,-145.82 948.21,-147.64"/>
+<polygon fill="#2a7a2a" stroke="#2a7a2a" points="947.02,-150.94 957.56,-152.06 950.01,-144.62 947.02,-150.94"/>
+<text text-anchor="middle" x="891.5" y="-136.99" font-family="Helvetica,sans-Serif" font-size="9.00">operand select</text>
+</g>
+<g id="node18" class="node">
+<title>cg</title>
+<path fill="#e3f4e3" stroke="#35507a" d="M431,-62.19C431,-62.19 363,-62.19 363,-62.19 357,-62.19 351,-56.19 351,-50.19 351,-50.19 351,-38.19 351,-38.19 351,-32.19 357,-26.19 363,-26.19 363,-26.19 431,-26.19 431,-26.19 437,-26.19 443,-32.19 443,-38.19 443,-38.19 443,-50.19 443,-50.19 443,-56.19 437,-62.19 431,-62.19"/>
+<text text-anchor="middle" x="397" y="-47.39" font-family="Helvetica,sans-Serif" font-size="11.00">clock_gate x2</text>
+<text text-anchor="middle" x="397" y="-35.39" font-family="Helvetica,sans-Serif" font-size="11.00">reset_sync</text>
+</g>
+<g id="edge26" class="edge">
+<title>cg&#45;&gt;rf</title>
+<path fill="none" stroke="#555555" stroke-dasharray="1,5" d="M419.08,-62.32C442.5,-81.95 482.1,-113.65 527.02,-141.29"/>
+<polygon fill="#555555" stroke="#555555" points="525.4,-144.4 535.77,-146.57 529.02,-138.41 525.4,-144.4"/>
+<text text-anchor="middle" x="489.5" y="-134.99" font-family="Helvetica,sans-Serif" font-size="9.00">gated clock</text>
+</g>
+</g>
+</svg>

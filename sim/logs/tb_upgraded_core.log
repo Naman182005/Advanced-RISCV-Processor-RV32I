@@ -1,0 +1,6 @@
+VCD info: dumpfile sim/tb_upgraded_core.vcd opened for output.
+INFO committed instructions (reference)=4750
+INFO pipeline flushes: static=1127 bimodal16=460 gshare4=945 bimodal2=1093 corrupted=1168
+[tb_upgraded_core] programs=41 checks=40100 failures=0
+RESULT: PASS
+tb/integration/tb_upgraded_core.v:278: $finish called at 82041000 (1ps)

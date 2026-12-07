@@ -1,0 +1,7 @@
+arith 16 23156
+custom 14 3423
+branch 17 880
+loop 7 80200
+loadstore 18 5984
+hazard 21 5490
+mixed 51 464

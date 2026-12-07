@@ -1,0 +1,4 @@
+VCD info: dumpfile sim/tb_perf_counters.vcd opened for output.
+[tb_perf_counters] checks=7131 failures=0 cpi_x1000=2067
+RESULT: PASS
+tb/unit/tb_perf_counters.v:193: $finish called at 7160000 (1ps)

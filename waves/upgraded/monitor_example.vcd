@@ -1,0 +1,826 @@
+$comment project RTL interpreter, not Icarus output $end
+$timescale 1ns $end
+$var wire 1 ! h.dut.u_monitor.clear $end
+$var wire 1 " h.dut.u_monitor.clk $end
+$var wire 32 # h.dut.u_monitor.cnt_branch $end
+$var wire 32 $ h.dut.u_monitor.cnt_control $end
+$var wire 32 % h.dut.u_monitor.cnt_correct $end
+$var wire 64 & h.dut.u_monitor.cnt_cycle $end
+$var wire 32 ' h.dut.u_monitor.cnt_data_hazard $end
+$var wire 32 ( h.dut.u_monitor.cnt_ex_idle $end
+$var wire 32 ) h.dut.u_monitor.cnt_exception $end
+$var wire 32 * h.dut.u_monitor.cnt_fault $end
+$var wire 32 + h.dut.u_monitor.cnt_flush $end
+$var wire 32 , h.dut.u_monitor.cnt_fwd_exmem $end
+$var wire 32 - h.dut.u_monitor.cnt_fwd_memwb $end
+$var wire 64 . h.dut.u_monitor.cnt_instret $end
+$var wire 32 / h.dut.u_monitor.cnt_jump $end
+$var wire 32 0 h.dut.u_monitor.cnt_load_use $end
+$var wire 32 1 h.dut.u_monitor.cnt_mem_access $end
+$var wire 32 2 h.dut.u_monitor.cnt_mispredict $end
+$var wire 32 3 h.dut.u_monitor.cnt_rf_write $end
+$var wire 32 4 h.dut.u_monitor.cnt_stall $end
+$var wire 1 5 h.dut.u_monitor.ev_branch $end
+$var wire 1 6 h.dut.u_monitor.ev_control $end
+$var wire 1 7 h.dut.u_monitor.ev_correct $end
+$var wire 1 8 h.dut.u_monitor.ev_data_hazard $end
+$var wire 1 9 h.dut.u_monitor.ev_ex_idle $end
+$var wire 1 : h.dut.u_monitor.ev_exception $end
+$var wire 1 ; h.dut.u_monitor.ev_fault $end
+$var wire 1 < h.dut.u_monitor.ev_flush $end
+$var wire 2 = h.dut.u_monitor.ev_fwd_exmem $end
+$var wire 2 > h.dut.u_monitor.ev_fwd_memwb $end
+$var wire 1 ? h.dut.u_monitor.ev_jump $end
+$var wire 1 @ h.dut.u_monitor.ev_load_use $end
+$var wire 1 A h.dut.u_monitor.ev_mem_access $end
+$var wire 1 B h.dut.u_monitor.ev_mispredict $end
+$var wire 1 C h.dut.u_monitor.ev_retire $end
+$var wire 1 D h.dut.u_monitor.ev_rf_write $end
+$var wire 1 E h.dut.u_monitor.ev_stall $end
+$var wire 19 F h.dut.u_monitor.inhibit $end
+$var wire 5 G h.dut.u_monitor.read_index $end
+$var wire 64 H h.dut.u_monitor.read_value $end
+$var wire 1 I h.dut.u_monitor.rst_n $end
+$var wire 32 J h.dut.u_monitor.selected $end
+$enddefinitions $end
+#0
+0!
+0"
+b0 #
+b0 $
+b0 %
+b0 &
+b0 '
+b0 (
+b0 )
+b0 *
+b0 +
+b0 ,
+b0 -
+b0 .
+b0 /
+b0 0
+b0 1
+b0 2
+b0 3
+b0 4
+05
+06
+07
+08
+19
+0:
+0;
+0<
+b0 =
+b0 >
+0?
+0@
+0A
+0B
+0C
+0D
+0E
+b0 F
+b0 G
+b0 H
+0I
+b0 J
+#5
+1"
+#10
+0"
+#15
+1"
+#20
+0"
+#25
+1"
+#30
+0"
+#35
+1"
+#40
+0"
+#45
+1"
+1I
+#50
+0"
+#55
+1"
+b1 &
+b1 (
+b1 H
+#60
+0"
+#65
+1!
+1"
+b10 &
+b10 (
+09
+b10 H
+#70
+0"
+#75
+0!
+1"
+b0 &
+b0 (
+b1010 G
+b0 H
+#80
+0"
+#85
+1"
+b1 &
+1C
+b11111 G
+#90
+0"
+#95
+1"
+b10 &
+b1 .
+1D
+b11100 G
+#100
+0"
+#105
+1"
+b11 &
+b10 .
+b1 3
+18
+19
+b1 =
+#110
+0"
+#115
+1"
+b100 &
+b1 '
+b1 (
+b1 ,
+b11 .
+b10 3
+15
+16
+1<
+1B
+0D
+#120
+0"
+#125
+1"
+b1 #
+b1 $
+b101 &
+b10 '
+b10 (
+b1 +
+b10 ,
+b100 .
+b1 2
+05
+06
+08
+09
+0<
+b0 =
+0B
+0C
+b11111 G
+#130
+0"
+#135
+1"
+b110 &
+b11100 G
+#140
+0"
+#145
+1"
+b111 &
+1C
+1D
+b11111 G
+#150
+0"
+#155
+1"
+b1000 &
+b101 .
+b11 3
+15
+16
+17
+18
+b1 =
+0D
+b11100 G
+#160
+0"
+#165
+1"
+b10 #
+b10 $
+b1 %
+b1001 &
+b11 '
+b11 ,
+b110 .
+05
+06
+07
+b0 =
+b1 >
+1D
+b11111 G
+#170
+0"
+#175
+1"
+b1010 &
+b100 '
+b1 -
+b111 .
+b100 3
+15
+16
+17
+b1 =
+b0 >
+0D
+b11100 G
+#180
+0"
+#185
+1"
+b11 #
+b11 $
+b10 %
+b1011 &
+b101 '
+b100 ,
+b1000 .
+05
+06
+07
+b0 =
+b1 >
+1D
+b11111 G
+#190
+0"
+#195
+1"
+b1100 &
+b110 '
+b10 -
+b1001 .
+b101 3
+15
+16
+17
+b1 =
+b0 >
+0D
+b11100 G
+#200
+0"
+#205
+1"
+b100 #
+b100 $
+b11 %
+b1101 &
+b111 '
+b101 ,
+b1010 .
+05
+06
+07
+b0 =
+b1 >
+1D
+b11111 G
+#210
+0"
+#215
+1"
+b1110 &
+b1000 '
+b11 -
+b1011 .
+b110 3
+15
+16
+17
+b1 =
+b0 >
+0D
+b11100 G
+#220
+0"
+#225
+1"
+b101 #
+b101 $
+b100 %
+b1111 &
+b1001 '
+b110 ,
+b1100 .
+05
+06
+07
+b0 =
+b1 >
+1D
+b11111 G
+#230
+0"
+#235
+1"
+b10000 &
+b1010 '
+b100 -
+b1101 .
+b111 3
+15
+16
+17
+b1 =
+b0 >
+0D
+b11100 G
+#240
+0"
+#245
+1"
+b110 #
+b110 $
+b101 %
+b10001 &
+b1011 '
+b111 ,
+b1110 .
+05
+06
+07
+b0 =
+b1 >
+1D
+b11111 G
+#250
+0"
+#255
+1"
+b10010 &
+b1100 '
+b101 -
+b1111 .
+b1000 3
+15
+16
+17
+b1 =
+b0 >
+0D
+b11100 G
+#260
+0"
+#265
+1"
+b111 #
+b111 $
+b110 %
+b10011 &
+b1101 '
+b1000 ,
+b10000 .
+05
+06
+07
+b0 =
+b1 >
+1D
+b11111 G
+#270
+0"
+#275
+1"
+b10100 &
+b1110 '
+b110 -
+b10001 .
+b1001 3
+15
+16
+17
+b1 =
+b0 >
+0D
+b11100 G
+#280
+0"
+#285
+1"
+b1000 #
+b1000 $
+b111 %
+b10101 &
+b1111 '
+b1001 ,
+b10010 .
+05
+06
+07
+b0 =
+b1 >
+1D
+b11111 G
+#290
+0"
+#295
+1"
+b10110 &
+b10000 '
+b111 -
+b10011 .
+b1010 3
+15
+16
+17
+b1 =
+b0 >
+0D
+b11100 G
+#300
+0"
+#305
+1"
+b1001 #
+b1001 $
+b1000 %
+b10111 &
+b10001 '
+b1010 ,
+b10100 .
+05
+06
+07
+19
+b0 =
+b1 >
+1D
+#310
+0"
+#315
+1"
+b11000 &
+b10010 '
+b11 (
+b1000 -
+b10101 .
+b1011 3
+15
+16
+1<
+b1 =
+b0 >
+1B
+0D
+#320
+0"
+#325
+1"
+b1010 #
+b1010 $
+b11001 &
+b10011 '
+b100 (
+b10 +
+b1011 ,
+b10110 .
+b10 2
+05
+06
+08
+09
+0<
+b0 =
+0B
+0C
+1E
+b10 G
+b10110 H
+#330
+0"
+#335
+1"
+b11010 &
+b1 4
+19
+#340
+0"
+#345
+1"
+b11011 &
+b101 (
+b10 4
+1C
+1D
+0E
+#350
+0"
+#355
+1"
+b11100 &
+b110 (
+b10111 .
+b1100 3
+09
+0C
+0D
+1E
+b110 G
+b1010 H
+b1010 J
+#360
+0"
+#365
+1"
+b11101 &
+b11 4
+19
+#370
+0"
+#375
+1"
+b11110 &
+b111 (
+b100 4
+1C
+1D
+0E
+#380
+0"
+#385
+1"
+b11111 &
+b1000 (
+b11000 .
+b1101 3
+09
+0C
+0D
+1E
+b111 G
+b10 H
+b10 J
+#390
+0"
+#395
+1"
+b100000 &
+b101 4
+19
+#400
+0"
+#405
+1"
+b100001 &
+b1001 (
+b110 4
+1C
+1D
+0E
+#410
+0"
+#415
+1"
+b100010 &
+b1010 (
+b11001 .
+b1110 3
+09
+0C
+0D
+1E
+b11 G
+b110 H
+b110 J
+#420
+0"
+#425
+1"
+b100011 &
+b111 4
+19
+b111 H
+b111 J
+#430
+0"
+#435
+1"
+b100100 &
+b1011 (
+b1000 4
+1C
+1D
+0E
+b1000 H
+b1000 J
+#440
+0"
+#445
+1"
+b100101 &
+b1100 (
+b11010 .
+b1111 3
+09
+0C
+0D
+1E
+b1 G
+b0 H
+b0 J
+#450
+0"
+#455
+1"
+b100110 &
+b1001 4
+19
+#460
+0"
+#465
+1"
+b100111 &
+b1101 (
+b1010 4
+1C
+1D
+0E
+#470
+0"
+#475
+1"
+b101000 &
+b1110 (
+b11011 .
+b10000 3
+09
+0C
+0D
+1E
+b0 G
+b101000 H
+#480
+0"
+#485
+1"
+b101001 &
+b1011 4
+19
+b101001 H
+#490
+0"
+#495
+1"
+b101010 &
+b1111 (
+b1100 4
+1C
+1D
+0E
+b101010 H
+#500
+0"
+#505
+1"
+b101011 &
+b10000 (
+b11100 .
+b10001 3
+09
+0C
+0D
+1E
+b10 G
+b11100 H
+#510
+0"
+#515
+1"
+b101100 &
+b1101 4
+19
+#520
+0"
+#525
+1"
+b101101 &
+b10001 (
+b1110 4
+1C
+1D
+0E
+#530
+0"
+#535
+1"
+b101110 &
+b10010 (
+b11101 .
+b10010 3
+09
+0C
+0D
+b1001 G
+b10 H
+b10 J
+#540
+0"
+#545
+1"
+b101111 &
+b11100 G
+b0 H
+b0 J
+#550
+0"
+#555
+1"
+b110000 &
+1C
+1D
+b0 G
+b110000 H
+#560
+0"
+#565
+1"
+b110001 &
+b11110 .
+b10011 3
+1A
+0D
+b110001 H
+#570
+0"
+#575
+1"
+b110010 &
+b11111 .
+b1 1
+0A
+b110010 H
+#580
+0"
+#585
+1"
+b110011 &
+b100000 .
+b110011 H
+#590
+0"
+#595
+1"
+b110100 &
+b100001 .
+b110100 H
+#600
+0"
+#605
+1"
+b110101 &
+b100010 .
+b110101 H
+#610
+0"
+#615
+1"
+b110110 &
+b100011 .
+b110110 H
+#620
+0"
+#625
+1"
+b110111 &
+b100100 .
+b110111 H
+#630
+0"
+#635
+1"
+b111000 &
+b100101 .
+b111000 H
+#640
+0"

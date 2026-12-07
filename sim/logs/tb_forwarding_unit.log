@@ -1,0 +1,5 @@
+VCD info: dumpfile sim/tb_forwarding_unit.vcd opened for output.
+[tb_forwarding_unit] directed_checks=86 exhaustive_checks=65536 random_checks=40000
+[tb_forwarding_unit] checks=105622 failures=0
+RESULT: PASS
+tb/unit/tb_forwarding_unit.v:255: $finish called at 52816000 (1ps)

@@ -1,0 +1,4 @@
+VCD info: dumpfile sim/tb_pipeline_registers.vcd opened for output.
+[tb_pipeline_registers] checks=55622 failures=0
+RESULT: PASS
+tb/unit/tb_pipeline_registers.v:374: $finish called at 60226000 (1ps)

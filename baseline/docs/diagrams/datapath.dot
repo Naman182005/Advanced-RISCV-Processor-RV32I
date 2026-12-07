@@ -1,0 +1,35 @@
+digraph datapath {
+    rankdir=LR;
+    graph [fontname="Helvetica", fontsize=12, nodesep=0.3, ranksep=0.45, labelloc=t, label="Processor datapath (data and main control signals)"];
+    node [shape=box, style="filled", fillcolor="#eef3fb", fontname="Helvetica", fontsize=10, color="#35507a"];
+    edge [fontname="Helvetica", fontsize=8, color="#444444"];
+
+    pcreg [label="PC"]; add4 [label="PC + 4", shape=ellipse];
+    pcmux [label="next PC mux\nredirect > stall > +4", shape=trapezium];
+    imem [label="IMEM", fillcolor="#f4f4f4"];
+    ifid [label="IF/ID\npc, instr, valid", fillcolor="#fff3d6"];
+    rf [label="Register file\n32 x 32"];
+    dec [label="Decoder"]; ig [label="Imm gen"];
+    idex [label="ID/EX\npc, rs1, rs2, imm, rd, funct3\ncontrols, valid", fillcolor="#fff3d6"];
+    fa [label="fwd A mux\nRF / EX-MEM / MEM-WB", shape=trapezium]; fb [label="fwd B mux", shape=trapezium];
+    ma [label="op A mux\nrs1 / PC / 0", shape=trapezium]; mb [label="op B mux\nrs2 / imm", shape=trapezium];
+    alu [label="ALU", shape=trapezium]; cu [label="SADD / CPOP", shape=trapezium];
+    link [label="PC + 4 (link)", shape=ellipse];
+    resmux [label="result mux\nALU / custom / link", shape=trapezium];
+    bu [label="branch compare\n+ target adder"];
+    exmem [label="EX/MEM\nresult, store data, rd, controls", fillcolor="#fff3d6"];
+    dmem [label="DMEM", fillcolor="#f4f4f4"];
+    memwb [label="MEM/WB\nresult, load data, rd, controls", fillcolor="#fff3d6"];
+    wbmux [label="WB mux\nALU result / load data", shape=trapezium];
+
+    pcreg -> imem -> ifid; pcreg -> add4 -> pcmux; pcmux -> pcreg; pcreg -> ifid;
+    ifid -> dec; ifid -> ig; ifid -> rf; dec -> idex; ig -> idex; rf -> idex; ifid -> idex;
+    idex -> fa; idex -> fb; fa -> ma; fb -> mb; idex -> ma [label="pc"]; idex -> mb [label="imm"];
+    ma -> alu; mb -> alu; fa -> cu; fb -> cu; alu -> resmux; cu -> resmux; idex -> link; link -> resmux;
+    fa -> bu; fb -> bu; idex -> bu [label="pc, imm"]; bu -> pcmux [label="redirect_pc", color="#b03030"];
+    resmux -> exmem; fb -> exmem [label="store data"];
+    exmem -> dmem [label="addr, wdata"]; dmem -> memwb [label="rdata"]; exmem -> memwb;
+    memwb -> wbmux; wbmux -> rf [label="rd_data"];
+    exmem -> fa [style=dashed, color="#2a7a2a", label="forward"]; wbmux -> fa [style=dashed, color="#2a7a2a"];
+    exmem -> fb [style=dashed, color="#2a7a2a"]; wbmux -> fb [style=dashed, color="#2a7a2a"];
+}

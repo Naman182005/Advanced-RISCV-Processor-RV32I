@@ -1,0 +1,3 @@
+[tb_perf_monitor] checks=1673 failures=0
+RESULT: PASS
+tb/unit/tb_perf_monitor.v:192: $finish called at 12931000 (1ps)

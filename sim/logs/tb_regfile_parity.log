@@ -1,0 +1,3 @@
+[tb_regfile_parity] checks=2081 failures=0
+RESULT: PASS
+tb/unit/tb_regfile_parity.v:107: $finish called at 1427000 (1ps)

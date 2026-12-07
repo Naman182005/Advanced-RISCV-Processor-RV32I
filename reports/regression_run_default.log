@@ -1,0 +1,27 @@
+tool: project interpreter (tools/rtl_interp/tbsim.py, not Icarus)
+tb_alu                       PASS            0.3s  [tb_alu] checks=16053 failures=0
+tb_immediate_generator       PASS            0.3s  [tb_immediate_generator] checks=12569 failures=0
+tb_program_counter           PASS            0.1s  [tb_program_counter] checks=1038 failures=0
+tb_register_file             PASS            0.2s  [tb_register_file] checks=6164 failures=0
+tb_decoder                   PASS           13.2s  [tb_decoder] checks=415715 failures=0
+tb_forwarding_unit           PASS            1.7s  [tb_forwarding_unit] checks=105622 failures=0
+tb_hazard_detection_unit     PASS            1.3s  [tb_hazard_detection_unit] checks=96574 failures=0
+tb_pipeline_registers        PASS            1.9s  [tb_pipeline_registers] checks=55674 failures=0
+tb_custom_alu_extension      PASS            2.6s  [tb_custom_alu_extension] checks=40124 failures=0
+tb_riscv_core_baseline       PASS           15.1s  [tb_riscv_core] programs=135 instructions=5422 reference_cycles=6984 checks=416369 failures=0
+tb_perf_counters             PASS            0.1s  [tb_perf_counters] checks=7131 failures=0 cpi_x1000=1808
+tb_clock_gate                PASS            0.1s  [tb_clock_gate] checks=6970 failures=0 gclk_edges=1240
+tb_riscv_core_low_power      PASS           16.7s  [tb_riscv_core] programs=135 instructions=5422 reference_cycles=6984 checks=416369 failures=0
+tb_low_power_activity        PASS           29.1s  [tb_low_power_activity] programs=24 checks=81626 failures=0
+tb_branch_predictor          PASS            0.3s  [tb_branch_predictor] checks=826 failures=0
+tb_perf_monitor              PASS            0.2s  [tb_perf_monitor] checks=1673 failures=0
+tb_hazard_monitor            PASS            0.3s  [tb_hazard_monitor] checks=2001 failures=0
+tb_csr                       PASS            2.2s  [tb_csr] checks=131098 failures=0
+tb_regfile_parity            PASS            0.1s  [tb_regfile_parity] checks=2081 failures=0
+tb_fault_unit                PASS            0.0s  [tb_fault_unit] checks=26 failures=0
+tb_power_modes               PASS            5.1s  [tb_power_modes] checks=1291 failures=0
+tb_upgraded_core             PASS           91.8s  [tb_upgraded_core] programs=41 checks=40349 failures=0
+tb_monitor_example           PASS            0.2s  [tb_monitor_example] checks=9 failures=0
+tb_fault_injection           PASS            2.2s  [tb_fault_injection] checks=93 failures=0
+24 of 24 passed
+exit=0

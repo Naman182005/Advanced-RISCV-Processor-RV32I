@@ -1,0 +1,4 @@
+wrote reference_program_low_power.vcd last_writeback_cycle=16
+wrote reference_program_baseline.vcd last_writeback_cycle=16
+wrote custom_ops_low_power.vcd last_writeback_cycle=18
+wrote load_use_variants_low_power.vcd last_writeback_cycle=18

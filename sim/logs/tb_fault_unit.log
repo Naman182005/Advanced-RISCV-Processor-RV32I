@@ -1,0 +1,3 @@
+[tb_fault_unit] checks=26 failures=0
+RESULT: PASS
+tb/unit/tb_fault_unit.v:145: $finish called at 340000 (1ps)
