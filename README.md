@@ -133,3 +133,15 @@ low_power_riscv_core/
 ## Future improvements
 
 Branch prediction, byte and halfword accesses, CSR and exception support, a register-file macro or latch array, scan insertion using the `test_enable` input, a hardware CPI divider, formal checks of the forwarding and hazard logic, and power estimation with simulation activity.
+
+## Architecture & Timing Diagrams
+
+### Block Diagram
+![Block Diagram](docs/diagrams/block_diagram.png)
+
+### 5-Stage Pipeline Datapath
+![Pipeline Datapath](docs/diagrams/datapath.png)
+
+### RTL Trace & Timing
+![RTL Trace](docs/diagrams/reference_program_rtl_trace.png)
+![Timing Diagram](docs/diagrams/reference_program_timing.png)
